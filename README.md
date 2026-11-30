@@ -21,6 +21,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v5.5.0 | [`v5.5.0`](https://github.com/chainguard-actions/oke-py-npm-audit-action/tree/v5.5.0) | [`50eca3b`](https://github.com/oke-py/npm-audit-action/commit/50eca3bcaabd0ac6311b59bdaa58bd0ba22f3da3) | [`HARDENING.md`](https://github.com/chainguard-actions/oke-py-npm-audit-action/blob/v5.5.0/HARDENING.md) |
 | v5.5.1 | [`v5.5.1`](https://github.com/chainguard-actions/oke-py-npm-audit-action/tree/v5.5.1) | [`de66451`](https://github.com/oke-py/npm-audit-action/commit/de66451a79cd895f0b2bfff49b47e05828b4b94d) | [`HARDENING.md`](https://github.com/chainguard-actions/oke-py-npm-audit-action/blob/v5.5.1/HARDENING.md) |
 | v5.5.2 | [`v5.5.2`](https://github.com/chainguard-actions/oke-py-npm-audit-action/tree/v5.5.2) | [`da53d50`](https://github.com/oke-py/npm-audit-action/commit/da53d502b06a0bc95f9ce3c0ebab0c4c713fae4a) | [`HARDENING.md`](https://github.com/chainguard-actions/oke-py-npm-audit-action/blob/v5.5.2/HARDENING.md) |
+| v5.5.3 | [`v5.5.3`](https://github.com/chainguard-actions/oke-py-npm-audit-action/tree/v5.5.3) | [`cb4a3d5`](https://github.com/oke-py/npm-audit-action/commit/cb4a3d51ffd21b582adb06321c00f274227c121e) | [`HARDENING.md`](https://github.com/chainguard-actions/oke-py-npm-audit-action/blob/v5.5.3/HARDENING.md) |
 
 ## Privacy
 
