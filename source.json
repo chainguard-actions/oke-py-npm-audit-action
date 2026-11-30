@@ -1,6 +1,16 @@
 {
   "owner": "oke-py",
   "repo": "npm-audit-action",
-  "version": "",
-  "url": "https://github.com/oke-py/npm-audit-action"
+  "version": "v5.5.3",
+  "commit_sha": "cb4a3d51ffd21b582adb06321c00f274227c121e",
+  "url": "https://github.com/oke-py/npm-audit-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/oke-py/npm-audit-action/v5.5.3/sha256-96325a83d3ee1f8290174f6c243f2463956de43d345099637d94ad366a1d962b.tar.gz",
+    "sha256": "96325a83d3ee1f8290174f6c243f2463956de43d345099637d94ad366a1d962b",
+    "size_bytes": 624650
+  }
 }
