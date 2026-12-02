@@ -1,0 +1,28 @@
+# Release notes list only PRs whose final diff changes dist/. The release
+# workflow labels each such PR with changes-dist and one release-* label
+# derived from the Conventional Commit type in its title.
+changelog:
+  exclude:
+    labels:
+      - ignore-for-release
+      - release minor
+      - release patch
+      - "autorelease: pending"
+      - "autorelease: tagged"
+    authors:
+      - github-actions[bot]
+  categories:
+    - title: Breaking Changes
+      labels:
+        - release-breaking
+    - title: Features
+      labels:
+        - release-feature
+    - title: Bug Fixes
+      labels:
+        - release-bug-fix
+    # changes-dist catches dist changes that have no release-* label yet.
+    - title: Other Changes
+      labels:
+        - release-other
+        - changes-dist
